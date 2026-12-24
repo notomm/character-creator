@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: 2026 Tommaso Monaco and the Kitchen Suite contributors
 // SPDX-License-Identifier: GPL-3.0-or-later
-// The only file that talks to Spatula, and only through the documented plug-in API and window.kitchenI18n.
+// The only file that talks to Spatula, through the documented plug-in API and window.kitchenI18n (and openDocs of Spatula's ui.js, for the manual window).
 import { load, store, S, KEY } from './recipe.js';
 import { T } from './i18n.js';
 
@@ -32,3 +32,5 @@ export async function send(bytes, name, old) {
   const d = api.project(), gone = was.asset; was.asset = made.asset; d.objects.splice(d.objects.indexOf(made), 1); if (!d.objects.some((o) => o.asset === gone)) delete d.assets[gone]; api.select(was.id); api.changed('all'); return was.id;
 }
 export const later = () => { clearTimeout(timer); timer = setTimeout(flush, 500); };
+/** Spatula's own manual window; docs.js puts this plug-in's manual in it */
+export const openDocs = (chapter) => import(new URL('js/ui.js', document.baseURI).href).then((m) => m.openDocs(chapter));
