@@ -99,6 +99,8 @@ Press <kbd>F1</kbd> there for the manual, or hover over any control and choose *
 
 ## For developers
 
+The code is in [`src/`](src).
+
 | File | For |
 |---|---|
 | `recipe.js` | The data of a character (`project.characterCreator`) |
@@ -113,7 +115,7 @@ Press <kbd>F1</kbd> there for the manual, or hover over any control and choose *
 | `tools/` | The scripts that build the packs in `assets/` from the original models |
 
 - Install the folder with *Preferences ▸ Plug-ins ▸ Install*. Installing copies it, so install again after a change.
-- The manual is [`docs/manual.html`](docs/manual.html), with its pictures in `docs/img`. `docs.js` shows it in Spatula's own manual window.
+- The manual is [`docs/manual.html`](docs/manual.html), with its pictures in `docs/img`. `src/docs.js` shows it in Spatula's own manual window.
 - How plug-ins work: [docs/PLUGINS.md](https://github.com/notomm/kitchen-suite/blob/main/docs/PLUGINS.md) in kitchen-suite.
 
 ## License
@@ -126,7 +128,7 @@ Character Creator is free software under the [GNU General Public License v3.0 or
   more hair by Cortu, culturalibre, faydaen and toigo), CC0 1.0. [Details](assets/real/CREDITS.md).
 - **Base models, hair, clothes, shoes and eyes of the other styles:** VRoid Studio sample models by **pixiv Inc. (VRoid Project)**,
   CC0 1.0. [Details](assets/anime/CREDITS.md). VRoid is a trademark of pixiv Inc.
-- **three.js** r170, [MIT](THREE-LICENSE.txt).
+- **three.js** r170, [MIT](src/THREE-LICENSE.txt).
 
 This plug-in is not made or endorsed by pixiv or the MakeHuman project.
 

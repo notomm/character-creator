@@ -22,7 +22,7 @@ import { PACK, PACK_REAL, lib, pieces, dyes, hairDye, WEAR, HAIR } from './wardr
 const cache = new Map(), sm = (a, b, x) => { x = clamp((x - a) / (b - a), 0, 1); return x * x * (3 - 2 * x); }, TYPE = { 5126: Float32Array, 5123: Uint16Array, 5125: Uint32Array, 5120: Int8Array, 5121: Uint8Array }, N = { SCALAR: 1, VEC2: 2, VEC3: 3, VEC4: 4, MAT4: 16 };
 /** a base model as plain arrays (kept, so reopening the creator is quick) */
 export function loadBase(file) { if (!cache.has(file)) cache.set(file, read(file).catch((e) => { cache.delete(file); throw e; })); return cache.get(file); }
-const get = async (file) => { const res = await fetch(new URL(file, import.meta.url)); if (!res.ok) throw new Error(file); return res; };
+const get = async (file) => { const res = await fetch(new URL('../' + file, import.meta.url)); if (!res.ok) throw new Error(file); return res; };
 /** a file of the wardrobe: all of them are in one pack (tools/pack.py) */
 const pack = (file) => keep(file, async () => { const buf = await (await get(file)).arrayBuffer(), n = new DataView(buf).getUint32(0, true); return { buf, at: 4 + n, index: JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 4, n))) }; });
 export async function stored(name, real) { const p = await pack(real ? PACK_REAL : PACK), e = p.index[name]; if (!e) throw new Error(name); return p.buf.slice(p.at + e[0], p.at + e[0] + e[1]); }
