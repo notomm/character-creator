@@ -1,0 +1,13 @@
+{
+  "id": "character-creator",
+  "name": "Character Creator",
+  "version": "1.0.0",
+  "description": "Design characters in their own full-window editor. Anime, low-poly, PS2-era, voxel, 2D pixel and realistic characters, female and male, with sliders for face and body, mix-and-match hair, clothes and accessories in your colours, texture painting on the model with layers, a pixel editor whose strokes on one sprite reach every direction and frame, wheelchairs, crutches and mounts for sprites, expressions and front / side / back reference pictures. Sends them to the scene rigged, with expressions for lip-sync, and saves them as GLB or as a sprite sheet. In the scene they are ordinary models and sprites, so Godot, Unreal and Blender exports contain them; reference pictures are left out.",
+  "author": "The Kitchen Suite contributors",
+  "license": "GPL-3.0-or-later",
+  "main": "main.js",
+  "apps": ["spatula"],
+  "repository": "notomm/kitchen-plugin-character-creator",
+  "min_app_version": "1.0.0-beta.2",
+  "languages": ["en", "it"]
+}
