@@ -18,7 +18,7 @@ Six styles, from anime to pixel sprites. Rigged and ready to animate.
 
 <br>
 
-<img src="docs/img/styles.jpg" alt="Six styles, from anime to PS2 street">
+<img src="docs/img/preview.webp" alt="Character Creator: six styles, and props that follow the body">
 
 </div>
 
@@ -32,6 +32,8 @@ Six styles, from anime to pixel sprites. Rigged and ready to animate.
 > **No AI and no internet.** Every style is built by code from ready-made bodies and wardrobes. You make the choices.
 
 ## What it does
+
+<img src="docs/img/styles.jpg" alt="Six styles, from anime to PS2 street">
 
 <table>
 <tr>
