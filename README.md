@@ -8,7 +8,7 @@
 Six styles, from anime to pixel sprites. Rigged and ready to animate.
 
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0--or--later-bfa226?style=flat-square)](LICENSE)
-![Version](https://img.shields.io/badge/version-1.0.0-bfa226?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.0.1-bfa226?style=flat-square)
 ![For Spatula](https://img.shields.io/badge/for-Spatula%201.0.0--beta.2%20or%20newer-555?style=flat-square)
 ![Languages](https://img.shields.io/badge/languages-English%20·%20Italiano-555?style=flat-square)
 
