@@ -101,7 +101,7 @@ Press <kbd>F1</kbd> there for the manual, or hover over any control and choose *
 
 ## For developers
 
-The code is in [`src/`](src).
+The code is in [`plugin/src/`](plugin/src).
 
 | File | For |
 |---|---|
@@ -127,10 +127,10 @@ Character Creator is free software under the [GNU General Public License v3.0 or
 ## Credits
 
 - **Realistic bodies, skins, hair and clothes:** **MakeHuman** (Data Collection AB, Joel Palmius, Jonas Hauquier and the MakeHuman team;
-  more hair by Cortu, culturalibre, faydaen and toigo), CC0 1.0. [Details](assets/real/CREDITS.md).
+  more hair by Cortu, culturalibre, faydaen and toigo), CC0 1.0. [Details](plugin/assets/real/CREDITS.md).
 - **Base models, hair, clothes, shoes and eyes of the other styles:** VRoid Studio sample models by **pixiv Inc. (VRoid Project)**,
-  CC0 1.0. [Details](assets/anime/CREDITS.md). VRoid is a trademark of pixiv Inc.
-- **three.js** r170, [MIT](src/THREE-LICENSE.txt).
+  CC0 1.0. [Details](plugin/assets/anime/CREDITS.md). VRoid is a trademark of pixiv Inc.
+- **three.js** r170, [MIT](plugin/src/THREE-LICENSE.txt).
 
 This plug-in is not made or endorsed by pixiv or the MakeHuman project.
 
