@@ -1,4 +1,4 @@
-# Builds character-creator.zip and publishes a GitHub Release with the version in plugin.json.
+# Builds character-creator.zip and publishes a GitHub Release with the version in plugin/plugin.json.
 # Actions ▸ Release ▸ Run workflow. The notes come from .github/release-notes.md.
 name: Release
 
@@ -16,15 +16,16 @@ jobs:
 
       - name: Build character-creator.zip
         run: |
-          echo "V=$(jq -r .version plugin.json)" >> "$GITHUB_ENV"
-          for f in src/*.js; do case "$f" in *.min.js) ;; *) node --input-type=module --check < "$f" ;; esac; done
+          for f in plugin/src/*.js; do case "$f" in *.min.js) ;; *) node --input-type=module --check < "$f" ;; esac; done
           mkdir -p dist
-          zip -q -r -X dist/character-creator.zip LICENSE README.md plugin.json assets docs src
-          sha256sum dist/character-creator.zip | tee -a "$GITHUB_STEP_SUMMARY"
+          cp -r LICENSE README.md docs plugin/
+          cd plugin && zip -q -r -X ../dist/character-creator.zip LICENSE README.md plugin.json docs assets src
 
       - name: Publish the release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view "v$V" > /dev/null 2>&1; then echo "::error::Version $V is already released. Raise it in plugin.json first."; exit 1; fi
+          V=$(jq -r .version plugin/plugin.json)
+          sha256sum dist/*.zip | tee -a "$GITHUB_STEP_SUMMARY"
+          if gh release view "v$V" > /dev/null 2>&1; then echo "::error::Version $V is already released. Raise it in plugin/plugin.json first."; exit 1; fi
           gh release create "v$V" dist/character-creator.zip --target "$GITHUB_SHA" --title "Spatula Character Creator $V" --notes-file .github/release-notes.md
