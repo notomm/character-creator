@@ -22,6 +22,11 @@ Six styles, from anime to pixel sprites. Rigged and ready to animate.
 
 </div>
 
+## Video
+
+https://github.com/user-attachments/assets/f7e7b91c-46cc-46af-8aa4-a78b664d224f
+
+
 <br>
 
 > [!NOTE]
